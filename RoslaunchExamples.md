@@ -8,7 +8,7 @@ ros2 launch mbzirc_demo mbzirc_demo.launch.py ign_args:="-v 4 -r mbzirc_oceandem
 
 ### Refactored launch file
 
-The use of the OpaqueFunction substitution seemed unnecessarily complicated and the Ament path finding seemed inconsistent with the launch substitution design, so I refactored the launch file, which I think is simpler: 
+The use of the `OpaqueFunction` substitution seemed unnecessarily complicated and the Ament path finding seemed inconsistent with the launch substitution design, so I refactored the launch file, which I think is simpler: 
 
 ```
 ros2 launch mbzirc_demo mbzirc_demo_refactor.launch.py ign_args:="-v 4 -r mbzirc_oceandemo.sdf"
