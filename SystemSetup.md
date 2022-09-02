@@ -19,12 +19,22 @@ In file included from /home/bsb/mbzirc_ws/src/mbzirc/mbzirc_seed/src/ReadRfRange
    23 | #include <ros_ign_interfaces/msg/param_vec.hpp>
 ```
 
-Build and run dockwater image - assumes you already cloned dockwater
+Build and run dockwater image - assumes you already cloned [dockwater](https://github.com/Field-Robotics-Lab/dockwater)
 
 ```
 cd ~WorkingCopies/dockwater
 git switch mbzirc-dev
+```
+
+Build the `galactic` base image and then the `mbzirc` image which adds specific bits to the base.
+
+```
+./build.bash galactic
 ./build.bash mbzirc
+```
+
+Start the container
+```
 ./run.bash dockwater:mbzirc
 ```
 
