@@ -34,7 +34,7 @@ Build workspace
 
 ```
 source /opt/ros/galactic/setup.bash
-cd ~mbzirc_ws/
+cd ~/mbzirc_ws/
 #colcon build --merge-install
 colcon build --symlink-install 
 source ~/mbzirc_ws/install/setup.bash 
