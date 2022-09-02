@@ -23,7 +23,7 @@ Build and run dockwater image - assumes you already cloned dockwater
 
 ```
 cd ~WorkingCopies/dockwater
-git switch bsb/mbzirc
+git switch mbzirc-dev
 ./build.bash mbzirc
 ./run.bash dockwater:mbzirc
 ```
